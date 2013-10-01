@@ -10,6 +10,14 @@ The widget's design is captured by the following sketch.
 
 ![](http://cl.ly/image/3o2Q2W2i3H01/docview-01.png)
 
+An alternative version provides somewhat more advanced options in the toolbar.
+
+![](http://cl.ly/image/3s1c111x093o/docview-02.png)
+
+Icons can also be used instead of textual commands.
+
+![](http://cl.ly/image/2b1b350k0c0c/docview-03.png)
+
 ## Functionality
 
 ### "Display" options
