@@ -56,6 +56,10 @@ While viewing a document, the user can share that document (subject to constrain
 
 > _What is the API for finding the sharing options of a content resource and of a user?_
 
+> _Is sharing handled completely by its own widget or must the document viewer widget take part in the action?_
+
 ### Commenting functionality
 
 While viewing a document, users can view the comments related to a document. While viewing existing comments, they can add their own comment.
+
+> _How does the commenting widget interact with the document viewer widget, if at all?_
