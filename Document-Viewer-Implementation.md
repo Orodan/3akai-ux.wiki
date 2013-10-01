@@ -24,6 +24,12 @@ The user can also see (and add to) a list of comments related to the document.
 
 ![](http://cl.ly/image/1j1H243r2E0N/docview-04.png)
 
+## Interface
+
+On creation, the widget is provided with a reference to the document to be previewed. It uses this reference (and the OAE API) to retrieve information about the document.
+
+> _Is the reference in the form of a `contentId` string as used by the `oae.api.content.js` API?_
+
 ## Functionality
 
 ### "Display" options
