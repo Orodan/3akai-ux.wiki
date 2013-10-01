@@ -18,6 +18,10 @@ Icons can also be used instead of textual commands.
 
 ![](http://cl.ly/image/2b1b350k0c0c/docview-03.png)
 
+The user can also see (and add to) a list of comments related to the document.
+
+![](http://cl.ly/image/1j1H243r2E0N/docview-04.png)
+
 ## Functionality
 
 ### "Display" options
