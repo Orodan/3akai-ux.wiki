@@ -20,6 +20,8 @@ Icons can also be used instead of textual commands.
 
 ![](http://cl.ly/image/2b1b350k0c0c/docview-03.png)
 
+> _Are all of these variations (basic, extended, icons) to be supported? If so, what determines which variation is displayed? User preference?_
+
 The user can also see (and add to) a list of comments related to the document.
 
 ![](http://cl.ly/image/1j1H243r2E0N/docview-04.png)
