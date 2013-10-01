@@ -46,4 +46,14 @@ Users can select the content of the right column from among the following option
 
 Users can select a magnification option for the currently displayed page. Possible values include 50%, 75%, 90%, 110%, 125%, 150%, 200%, and "fit to width of window".
 
-In the icon-based toolbar, the "zoom in" and "zoom out" icons advance to the next (or previous) setting in that list; the "full screen" icon 
+In the icon-based toolbar, the "zoom in" and "zoom out" icons advance to the next (or previous) setting in that list; the "full screen" setting is a separate icon.
+
+### Sharing functionality
+
+While viewing a document, the user can share that document (subject to constraints and permissions established for the document and in place for the user).
+
+> _What is the API for finding the sharing options of a content resource and of a user?_
+
+### Commenting functionality
+
+While viewing a document, users can view the comments related to a document. While viewing existing comments, they can add their own comment.
