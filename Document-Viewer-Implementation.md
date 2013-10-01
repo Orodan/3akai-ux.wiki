@@ -30,6 +30,8 @@ On creation, the widget is provided with a reference to the document to be previ
 
 > _Is the reference in the form of a `contentId` string as used by the `oae.api.content.js` API?_
 
+> _What format will the OAE use to provide the document? Presumably the client-side code won't process the document, e.g. for pagination, but, rather, the server will provide reference(s) to all of the individual pages (and thumbnails) comprising the document, as well as the section names and reference(s). It seems like the individual pages must be images? If so, will there be difference references for different resolutions or will the client code always just retrieve the full-size image and rely on the browser to scale (e.g. zoom) appropriately?_ 
+
 ## Functionality
 
 ### "Display" options
