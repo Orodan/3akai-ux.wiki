@@ -41,3 +41,9 @@ Users can select the content of the right column from among the following option
 * **_Thumbnail pages._** The right column shows thumbnail images of each page in the document. Users may navigate to any page by clicking on that page in the thumbnail.
 * **_Table of contents._** The right column shows a list of section headings in the document. Users may navigate to the beginning of any section by clicking on that section in the thumbnail.
 * **_Fullscreen._** No right column is present; rather, the main document view expands to fill that space on the web page.
+
+### Magnification options
+
+Users can select a magnification option for the currently displayed page. Possible values include 50%, 75%, 90%, 110%, 125%, 150%, 200%, and "fit to width of window".
+
+In the icon-based toolbar, the "zoom in" and "zoom out" icons advance to the next (or previous) setting in that list; the "full screen" icon 
