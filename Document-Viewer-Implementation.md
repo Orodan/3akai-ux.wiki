@@ -1,5 +1,7 @@
 In its present form, this page exists to pose questions and collect answers about implementing a document preview widget in OAE.
 
+> _Outstanding questions are formatted as italicized blocks of text, just like this one._
+
 ## Purpose
 
 The document preview widget lets users look at the contents of a document uploaded to the OAE. While viewing a document, users can navigate through the document, share the document with others, and view comments related to the document.
