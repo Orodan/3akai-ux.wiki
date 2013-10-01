@@ -1,3 +1,21 @@
-In its present form, this page exists to pose questions and collect answers about implementing a document preview widget in OAE. The widget's design is captured by the following mockup.
+In its present form, this page exists to pose questions and collect answers about implementing a document preview widget in OAE.
+
+## Purpose
+
+The document preview widget lets users look at the contents of a document uploaded to the OAE. While viewing a document, users can navigate through the document, share the document with others, and view comments related to the document.
+
+## Design Sketches
+
+The widget's design is captured by the following sketch.
 
 ![](http://cl.ly/image/3o2Q2W2i3H01/docview-01.png)
+
+## Functionality
+
+### "Display" options
+
+Users can select the content of the right column from among the following options
+
+* **_Thumbnail pages._** The right column shows thumbnail images of each page in the document. Users may navigate to any page by clicking on that page in the thumbnail.
+* **_Table of contents._** The right column shows a list of section headings in the document. Users may navigate to the beginning of any section by clicking on that section in the thumbnail.
+* **_Fullscreen._** No right column is present; rather, the main document view expands to fill that space on the web page.
