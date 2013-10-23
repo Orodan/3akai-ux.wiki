@@ -48,10 +48,16 @@ CasperJS will execute all tests on a new tenant `test.oae.com`. For the tenant t
 As with the QUnit tests you will need to run `npm install -d` in the `3akai-ux` repository to install any other dependencies that drive CasperJS. Grunt uses the `grunt-casperjs` module to run tests and tries to install CasperJS if it has not been detected on your machine. The module is suffering from a bug where it fails to install CasperJS so it is advised to install CasperJS before running `npm install -d`.
 
 ##### Running the CasperJS tests
-Once CasperJS has been installed, `npm install -d` completes successfully and you added the test tenant to your hosts file you are ready to run the tests by executing `grunt casperjs`.
+Once CasperJS has been installed, `npm install -d` completes successfully and you added the test tenant to your hosts file you are ready to run the tests by executing `grunt casperjs` in the 3akai-ux directory.
 
 An example of the terminal output:
 ![`grunt casperjs` terminal output](http://s16.postimg.org/hb9mepnhh/Screen_Shot_2013_10_23_at_11_23_15.png)
+
+###### Running an individual test
+You can also run an individual test to save time when developing a widget. This command uses CasperJS directly so it requires a bit more work that grunt would otherwise cover. We need to give CasperJS the path to all files that need to be included in each test, give the path to were `prep.js` is located (prepares the tenant for the tests) and give it the path to the file we want to test.
+```
+casperjs test --includes='tests/casperjs/util/include/admin.js','tests/casperjs/util/include/collabdocs.js','tests/casperjs/util/include/content.js','tests/casperjs/util/include/discussions.js','tests/casperjs/util/include/follow.js','tests/casperjs/util/include/groups.js','tests/casperjs/util/include/users.js','tests/casperjs/util/include/util.js' --pre=tests/casperjs/util/prep.js path/to/test.js
+```
 
 #### Run QUnit and CasperJS together
 It's possible to run QUnit and CasperJS together in one command by doing `grunt test --qunit-host tenant1.oae.com` where `tenant1.oae.com` needs to be replaced by a running tenant.
