@@ -111,6 +111,8 @@ casper.run(function() {
 });
 ```
 
+The name you give to the file containing your test is irrelevant to the test itself. For consistency sake the tests for widgets get the ID of the widget as a name. Other tests get a descriptive name (e.g. `login.js`).
+
 #### Run QUnit and CasperJS together
 It's possible to run QUnit and CasperJS together in one command by doing `grunt test --qunit-host tenant1.oae.com` where `tenant1.oae.com` needs to be replaced by a running tenant.
 
