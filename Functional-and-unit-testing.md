@@ -59,6 +59,58 @@ You can also run an individual test to save time when developing a widget. This 
 casperjs test --includes='tests/casperjs/util/include/admin.js','tests/casperjs/util/include/collabdocs.js','tests/casperjs/util/include/content.js','tests/casperjs/util/include/discussions.js','tests/casperjs/util/include/follow.js','tests/casperjs/util/include/groups.js','tests/casperjs/util/include/users.js','tests/casperjs/util/include/util.js' --pre=tests/casperjs/util/prep.js path/to/test.js
 ```
 
+##### Write your own tests
+You can easily write your own tests in the existing framework. CasperJS looks for tests in `admin/tests/*` and `node_modules/oae-core/*/tests/`. If new files are added to those directories they automatically get picked up.
+
+The template below contains the basics for every test in the OAE.
+* `casper.test.comment()` prints the title of the test in the terminal.
+* `casper.start()` will start the headless webkit browser and point it to the specified page.
+    * Every test creates its own users to test with (keeps things separated).
+    * `casper.then()` adds a navigation step to the test.
+        * `casper.echo()` prints the title of the navigation step in the terminal
+        * `executeFirstTestBlock` calls the test block function. We use separate functions for maintainability and readability.
+    * At the end of every test the user needs to log out to prepare for the next test.
+* The `casper.run()` callback will instruct CasperJS to start the next test when this one finishes.
+```
+casper.test.comment('Widget - My first CasperJS test');
+
+/**
+ * Execute the first test block
+ */
+var executeFirstTestBlock = function() {};
+
+/**
+ * Starts the browser and points it to the landing page.
+ */
+casper.start('http://test.oae.com/', function() {
+    // Create a user to test with
+    var user = null;
+    userUtil().createUsers(1, function(users) {
+        user = users[0];
+    });
+
+    // Login with that user
+    casper.then(function() {
+        userUtil().doLogIn(user.username, 'password');
+    });
+
+    // Execute a first test block
+    casper.then(function() {
+        casper.echo('Execute a first test block', 'INFO');
+        executeFirstTestBlock();
+    });
+
+    // Log out at the end of the test
+    casper.then(function() {
+        userUtil().doLogOut();
+    });
+});
+
+casper.run(function() {
+    this.test.done();
+});
+```
+
 #### Run QUnit and CasperJS together
 It's possible to run QUnit and CasperJS together in one command by doing `grunt test --qunit-host tenant1.oae.com` where `tenant1.oae.com` needs to be replaced by a running tenant.
 
