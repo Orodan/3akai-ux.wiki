@@ -31,7 +31,7 @@ An example of the terminal output:
 ![`grunt qunit:cam.oae.com` terminal output](http://s9.postimg.org/63ii4jqy7/Screen_Shot_2013_10_23_at_10_18_25.png)
 
 An example of the browser output:
-!['Example test'](http://s12.postimg.org/46be2lydp/Screen_Shot_2013_10_23_at_09_56_38.png)
+!['QUnit browser output'](http://s12.postimg.org/46be2lydp/Screen_Shot_2013_10_23_at_09_56_38.png)
 
 #### CasperJS
 [CasperJS](http://casperjs.org/) is an open source navigation scripting & testing utility written in Javascript for the [PhantomJS](http://phantomjs.org/) WebKit headless browser and [SlimerJS](http://slimerjs.org/) (Gecko). It eases the process of defining a full navigation scenario and provides useful high-level functions, methods & syntactic sugar for doing common tasks.
@@ -50,3 +50,10 @@ As with the QUnit tests you will need to run `npm install -d` in the `3akai-ux` 
 ##### Running the CasperJS tests
 Once CasperJS has been installed, `npm install -d` completes successfully and you added the test tenant to your hosts file you are ready to run the tests by executing `grunt casperjs`.
 
+An example of the terminal output:
+![`grunt casperjs` terminal output](http://s16.postimg.org/hb9mepnhh/Screen_Shot_2013_10_23_at_11_23_15.png)
+
+#### Run QUnit and CasperJS together
+It's possible to run QUnit and CasperJS together in one command by doing `grunt test --qunit-host tenant1.oae.com` where `tenant1.oae.com` needs to be replaced by a running tenant.
+
+This will run the CasperJS tests first followed by the QUnit tests (we use this on [Travis CI](https://travis-ci.org/oaeproject/3akai-ux)).
