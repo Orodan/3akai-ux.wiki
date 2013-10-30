@@ -117,3 +117,8 @@ The name you give to the file containing your test is irrelevant to the test its
 It's possible to run QUnit and CasperJS together in one command by doing `grunt test --qunit-host tenant1.oae.com` where `tenant1.oae.com` needs to be replaced by a running tenant.
 
 This will run the CasperJS tests first followed by the QUnit tests (we use this on [Travis CI](https://travis-ci.org/oaeproject/3akai-ux)).
+
+#### FAQ
+I'm getting a `>> PhantomJS timed out, possibly due to a missing QUnit start() call.` failure and my tests won't run.
+- Do you have PhantomJS installed? `phantomjs --version`
+- Did you specify an existing tenant when running the tests? `grunt test --qunit-host tenant1.oae.com` or `grunt qunit:tenant1.oae.com`
