@@ -56,7 +56,7 @@ An example of the terminal output:
 ###### Running an individual test
 You can also run an individual test to save time when developing a widget. This command uses CasperJS directly so it requires a bit more work that grunt would otherwise cover. We need to give CasperJS the path to all files that need to be included in each test, give the path to were `prep.js` is located (prepares the tenant for the tests) and give it the path to the file we want to test.
 ```
-casperjs test --includes='tests/casperjs/util/include/admin.js','tests/casperjs/util/include/collabdocs.js','tests/casperjs/util/include/content.js','tests/casperjs/util/include/discussions.js','tests/casperjs/util/include/follow.js','tests/casperjs/util/include/groups.js','tests/casperjs/util/include/users.js','tests/casperjs/util/include/util.js' --pre=tests/casperjs/util/prep.js path/to/test.js
+casperjs test --includes='tests/casperjs/util/include/admin.js','tests/casperjs/util/include/collabdocs.js','tests/casperjs/util/include/config.js','tests/casperjs/util/include/content.js','tests/casperjs/util/include/discussions.js','tests/casperjs/util/include/follow.js','tests/casperjs/util/include/groups.js','tests/casperjs/util/include/users.js','tests/casperjs/util/include/util.js' --pre=tests/casperjs/util/prep.js path/to/test.js
 ```
 
 ##### Write your own tests
