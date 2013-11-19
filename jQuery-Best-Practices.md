@@ -1,8 +1,6 @@
 Here is a quick summary of some of the best practices for using jQuery on a web site. By no means are these original to me; rather, I’ve compiled them from several presentations, tutorials, and other posts. The real authors include noted JavaScript experts such as Addy Osmani and Paul Irish. (The complete list is at the end of the article.)
 
-## Style
-
-### Use $ Prefix for Variables Containing jQuery Selections
+## Use $ Prefix for Variables Containing jQuery Selections
 
 Variables that store jQuery selections should use the `$` as the first character in their names.
 
@@ -14,9 +12,9 @@ Good:
 
 	var $el = $('#id');
 
-[[Artz]]
+Source(s): [[Artz]]
 
-### Take advantage of jQuery Chaining
+## Take advantage of jQuery Chaining
 
 Bad:
 
@@ -28,9 +26,9 @@ Good:
 
 	$el.addClass('class').on('click',fn).css('opacity', '1.0');
 			
-[[Artz]], [[Buckler]], [[Didier]], [[Faeti]], [[Franko]], [[Osmani]], [[Way]]
+Source(s): [[Artz]], [[Buckler]], [[Didier]], [[Faeti]], [[Franko]], [[Osmani]], [[Way]]
 
-### Use $.find()
+## Use $.find()
 
 Use the jQuery `.find()` method instead of specifying an explicit context when making a selection.
 
@@ -44,9 +42,9 @@ Good:
 	var $outer = $('#id-outer');
 	var $inner = $outer.find('#id-inner');
 
-[[Artz]], [[Irish]], [[Lal]], [[Osmani]], [[Way]]
+Source(s): [[Artz]], [[Irish]], [[Lal]], [[Osmani]], [[Way]]
 
-### Take Advantage of $.Deferred
+## Take Advantage of $.Deferred
 
 From the [jQuery API](http://api.jquery.com/jQuery.ajax/):
 
@@ -66,9 +64,9 @@ Good:
 		// process response
 	});
 
-[[Didier]], [[Franko]]
+Source(s): [[Didier]], [[Franko]]
 
-### Use Object Literals
+## Use Object Literals
 
 Combine properties into a single object literal.
 
@@ -87,39 +85,9 @@ Good:
 	});
 
 
-[[Faeti]], [[Lal]], [[Way]]
+Source(s): [[Faeti]], [[Lal]], [[Way]]
 
-## Robustness
-
-### Wrap Code in Immediately Invoked Function Expression
-
-Protect code naming conflicts by ensuring that `$` is locally scoped.
-
-Bad:
-
-	$('document').ready(function() {
-		// start execution
-	});
-
-Bad:
-
-	$(function() {
-		// start execution
-	});
-
-Good:
-
-	(function($, window, document) {
-		$(function() {
-			// start execution
-		})
-	}(window.jQuery, window, document));
-
-[[Franko]], [[Lal]], [[Way]]
-
-## Performance
-
-### Use Efficient Selections
+## Use Efficient Selections
 
 When selecting elements, descend from an `id` if possible, otherwise use a tag name. Avoid using a class name without a tag name.
 
@@ -135,10 +103,10 @@ Best:
 
 	var $el = $('#id');
 	
-[[Artz]], [[Buckler]], [[Didier]], [[Faeti]], [[Franko]], [[Irish]], [[LPRocksIT]], [[Osmani]]
+Source(s): [[Artz]], [[Buckler]], [[Didier]], [[Faeti]], [[Franko]], [[Irish]], [[LPRocksIT]], [[Osmani]]
 
 
-### Select Specific First
+## Select Specific First
 
 For multi-level selections, narrow to the most specific selector first. And note that jQuery processes selectors _from right to left_.
 
@@ -152,9 +120,9 @@ Good:
 
 	var $el = $('#id').find('em');
 	
-[[Buckler]], [[Didier]], [[Franko]], [[Irish]], [[LPRocksIT]]
+Source(s): [[Buckler]], [[Didier]], [[Franko]], [[Irish]], [[LPRocksIT]]
 
-### Cache Selections
+## Cache Selections
 
 Unless the selection is dynamic and subject to change, cache the result of a jQuery selection in a JavaScript variable.
 
@@ -171,9 +139,9 @@ Good:
 	//...
 	$el.removeClass('class');
 
-[[Artz]], [[Buckler]], [[Didier]], [[Faeti]], [[Franko]], [[Lal]], [[LPRocksIT]], [[Osmani]], [[Way]]
+Source(s): [[Artz]], [[Buckler]], [[Didier]], [[Faeti]], [[Franko]], [[Lal]], [[LPRocksIT]], [[Osmani]], [[Way]]
 
-### Use Sub-Queries
+## Use Sub-Queries
 
 When possible, select from within a previously cached selection rather than selecting from the entire DOM.
 
@@ -187,9 +155,9 @@ Good:
 	var $outer = $('#id-outer');
 	var $inner = $outer.find('#id-inner');
 
-[[Artz]]
+Source(s): [[Artz]]
 
-### Limit Direct DOM Manipulation
+## Limit Direct DOM Manipulation
 
 Perform as much processing as possible on elements that are detached from the DOM.
 
@@ -210,9 +178,9 @@ Good:
 
 Even if the parent element is already in the DOM, for extensive manipulations it is better to `detach()` it from the DOM, perform the manipulations, and then reattach it.
 
-[[Artz]], [[Franko]], [[Irish]], [[LPRocksIT]], [[Osmani]]
+Source(s): [[Artz]], [[Franko]], [[Irish]], [[LPRocksIT]], [[Osmani]]
 
-### Rely on Event Delegation
+## Rely on Event Delegation
 
 Instead of attaching event handlers to individual elements, attach a single handler to a parent element and use the target property to determine the specific event target.
 
@@ -228,7 +196,7 @@ Good:
 		$(ev.target).addClass('clicked');
 	});
 
-[[Artz]], [[Franko]], [[LPRocksIT]], [[Osmani]]
+Source(s): [[Artz]], [[Franko]], [[LPRocksIT]], [[Osmani]]
 
 ## Sources
 
