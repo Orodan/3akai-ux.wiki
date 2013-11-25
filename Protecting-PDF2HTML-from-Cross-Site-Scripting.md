@@ -34,10 +34,10 @@ One method to protect against XSS attacks against PDF2HTML tools is to "sanitize
 
 * Chris O'Hara's [node-validator](https://github.com/chriso/node-validator).
 * Ben Smawfield's [Caja-HTML-Sanitizer](https://github.com/theSmaw/Caja-HTML-Sanitizer)
+* GoInstant's [Secure Filters](https://github.com/goinstant/secure-filters)
 
 Of course, those tools may themselves have exploitable defects, but the extra layer of protection they add is significant. It is also noteworthy that the foundation for the latter tool was developed by security experts at Google specifically to protect against XSS (and other) web-based attacks.
 
 ## Content Security Policy
 
 The ultimate protection against cross site scripting (regardless of the attack vector) is for the web site to implement [Content Security Policy](https://developer.mozilla.org/en-US/docs/Security/CSP/Introducing_Content_Security_Policy) (CSP). As of this writing, browser support for CSP is not universal, so it would be premature to rely exclusively on CSP. Also, CSP places some significant constraints on the normal content that a web site delivers, so migrating a web site to CSP may be a non-trivial task. CSP can be enabled in a "report only" mode, however. Sites that intend to deploy CSP eventually may see substantial benefit in using this mode for an interim period to identify required changes to their content. This interim period can be useful even without universal browser support for the policy.
-
