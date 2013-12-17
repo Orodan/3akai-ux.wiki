@@ -28,3 +28,25 @@ Some quick notes on a proof-of-concept integration between the [Open Academic En
 
 * How (if at all) will the system handle discussions related to an assignment before any content is submitted for assessment?
 * What (if any) are the policies on submission? (e.g. no re-submissions, no submissions past due date, ...) Are they fixed or do they vary by assignment? How are they enforced? (e.g. by the D2L API) Are those policies exposed prior to a submission attempt? (e.g. by the D2L API)
+
+### Initial Design Mockups
+
+First thoughts are that assessment is going to be very important to the users, so it may warrant it's own clip, as in the following:
+
+![](http://f.cl.ly/items/0k0f3p133W0f2V380J3P/collapsed.png)
+
+Alternatives:
+
+* Move Assessment clip to right side
+* Incorporate assessment functionality in main clip (although it would likely force a multi-line action list, which may present usability problems
+* Incorporate assessment functionality in Share clip (possibly renaming it as well)
+
+The assessment actions would be to submit (or resubmit), discuss, or check status, as in
+
+![](http://f.cl.ly/items/022E0d1x343U3m3K320y/expanded.png)
+
+Alternatives:
+
+* Incorporate assessment discussions within content comments, either intermingled or as separate section (e.g. above comments or in a parallel column). (Note: unlike comments, assessment discussions should only be visible to content owner.)
+* Incorporate assessment status in thumbnail icon and name in main clip
+* If the preceding two alternatives are adopted, the submit action could be moved to the standard Share clip.
