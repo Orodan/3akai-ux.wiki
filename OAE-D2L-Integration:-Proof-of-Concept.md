@@ -58,4 +58,6 @@ When expanded, the Share clip offers the traditional sharing functionality as we
 
 Alternatives:
 
-* The Share clip might be renamed, e.g. "Share/Submit" or "Actions"
+* The Share clip might be renamed, e.g. "Share/Submit" or "Actions", as in the following
+
+![](http://f.cl.ly/items/0j202T3y2H1D470A1Q45/actions.png)
