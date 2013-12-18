@@ -32,6 +32,8 @@ Some quick notes on a proof-of-concept integration between the [Open Academic En
 
 ### Initial Design Mockups
 
+The following mockups present some quick (and very rough) design ideas for the interaction. The two subsections represent two different extremes -- one that treats assessments as a separate and distinct part of the OAE environment and another that more tightly integrates assessments into the overall OAE. Initial implementation may, of course, combine aspects from both approaches.
+
 #### Option 1: Make assessment a prominent part of the interface
 
 If assessment is very important to the users, it may warrant it's own clip, as in the following:
@@ -45,6 +47,10 @@ Alternatives:
 The assessment actions would be to submit (or resubmit), discuss, or check status, as in
 
 ![](http://f.cl.ly/items/022E0d1x343U3m3K320y/expanded.png)
+
+Discussions related to the assessment could be presented in a modal dialog (similar to way OAE presents content revisions today).
+
+![](http://f.cl.ly/items/3w1s1u0S1A232r430920/modal.png)
 
 #### Option 2: Integrate assessment within the existing interface
 
