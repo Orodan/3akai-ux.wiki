@@ -32,6 +32,8 @@ Some quick notes on a proof-of-concept integration between the [Open Academic En
 
 ### Initial Design Mockups
 
+#### Option 1: Make assessment a prominent part of the interface
+
 First thoughts are that assessment is going to be very important to the users, so it may warrant it's own clip, as in the following:
 
 ![](http://f.cl.ly/items/0k0f3p133W0f2V380J3P/collapsed.png)
@@ -39,15 +41,17 @@ First thoughts are that assessment is going to be very important to the users, s
 Alternatives:
 
 * Move Assessment clip to right side
-* Incorporate assessment functionality in main clip (although it would likely force a multi-line action list, which may present usability problems
-* Incorporate assessment functionality in Share clip (possibly renaming it as well)
 
 The assessment actions would be to submit (or resubmit), discuss, or check status, as in
 
 ![](http://f.cl.ly/items/022E0d1x343U3m3K320y/expanded.png)
 
-Alternatives:
+#### Option 2: Integrate assessment within the existing interface
 
-* Incorporate assessment discussions within content comments, either intermingled or as separate section (e.g. above comments or in a parallel column). (Note: unlike comments, assessment discussions should only be visible to content owner.)
-* Incorporate assessment status in thumbnail icon and name in main clip
-* If the preceding two alternatives are adopted, the submit action could be moved to the standard Share clip.
+Another approach is to integrate assessments within the existing OAE interface. For content submitted for assessment the subtitle can indicate the assessment status and the Share clip can be expanded to include submission.
+
+![](http://f.cl.ly/items/1j09230W3R0i0J060c11/noclip.png)
+
+When expanded, the Share clip offers the traditional sharing functionality as well as submission.
+
+![](http://f.cl.ly/items/1X340L2S3M400Q38100p/shareclip.png)
