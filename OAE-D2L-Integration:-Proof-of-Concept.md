@@ -29,6 +29,7 @@ Some quick notes on a proof-of-concept integration between the [Open Academic En
 * How (if at all) will the system handle discussions related to an assignment before any content is submitted for assessment?
 * What (if any) are the policies on submission? (e.g. no re-submissions, no submissions past due date, ...) Are they fixed or do they vary by assignment? How are they enforced? (e.g. by the D2L API) Are those policies exposed prior to a submission attempt? (e.g. by the D2L API)
 * Does the D2L API provide a name (and thumbnail) for instructors?
+* Does D2L support the concept of revoking a submission?
 
 ### Initial Design Mockups
 
