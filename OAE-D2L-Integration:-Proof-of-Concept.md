@@ -2,8 +2,8 @@ Some quick notes on a proof-of-concept integration between the [Open Academic En
 
 ### System Roles
 
-* Students use OAE for all interactions relating to submission of work for assessment.
-* Instructors use D2L for all interactions relating to assessment of student work.
+* Students use OAE to manage their activities related to assessment of their work.
+* Instructors use D2L to manage their activities relating to assessment of student work.
 
 ### Typical Scenario
 
@@ -34,7 +34,7 @@ Some quick notes on a proof-of-concept integration between the [Open Academic En
 
 #### Option 1: Make assessment a prominent part of the interface
 
-First thoughts are that assessment is going to be very important to the users, so it may warrant it's own clip, as in the following:
+If assessment is very important to the users, it may warrant it's own clip, as in the following:
 
 ![](http://f.cl.ly/items/0k0f3p133W0f2V380J3P/collapsed.png)
 
@@ -48,7 +48,7 @@ The assessment actions would be to submit (or resubmit), discuss, or check statu
 
 #### Option 2: Integrate assessment within the existing interface
 
-Another approach is to integrate assessments within the existing OAE interface. For content submitted for assessment the subtitle can indicate the assessment status and the Share clip can be expanded to include submission.
+Another approach is to integrate assessments within the existing OAE interface. The content subtitle can indicate assessment status, and the Share clip can be expanded to include submission.
 
 ![](http://f.cl.ly/items/1j09230W3R0i0J060c11/noclip.png)
 
