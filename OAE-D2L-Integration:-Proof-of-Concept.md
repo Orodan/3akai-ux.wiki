@@ -55,3 +55,7 @@ Another approach is to integrate assessments within the existing OAE interface. 
 When expanded, the Share clip offers the traditional sharing functionality as well as submission.
 
 ![](http://f.cl.ly/items/1X340L2S3M400Q38100p/shareclip.png)
+
+Alternatives:
+
+* The Share clip might be renamed, e.g. "Share/Submit"
