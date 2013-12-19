@@ -68,3 +68,5 @@ Alternatives:
 * The Share clip might be renamed, e.g. "Share/Submit" or "Actions", as in the following
 
 ![](http://f.cl.ly/items/0j202T3y2H1D470A1Q45/actions.png)
+
+In this approach, any discussion related to the assignment appears as a normal (private) OAE discussion.
