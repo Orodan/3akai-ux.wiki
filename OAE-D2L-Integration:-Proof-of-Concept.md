@@ -33,40 +33,20 @@ Some quick notes on a proof-of-concept integration between the [Open Academic En
 
 ### Initial Design Mockups
 
-The following mockups present some quick (and very rough) design ideas for the interaction. The two subsections represent two different extremes -- one that treats assessments as a separate and distinct part of the OAE environment and another that more tightly integrates assessments into the overall OAE. Initial implementation may, of course, combine aspects from both approaches.
+> Note: Alternative approaches can be see in earlier revisions of this document
 
-#### Option 1: Make assessment a prominent part of the interface
+The design approach below tries to leverage the existing OAE environment and components by integrating D2L seamlessly within the OAE experience. To submit content for assessment, the student uses the existing Share functionality and shares the content with an entity representing the D2L course.
 
-If assessment is very important to the users, it may warrant it's own clip, as in the following:
+![](http://f.cl.ly/items/260u3f1m0x2u190g002y/share2.png)
 
-![](http://f.cl.ly/items/0k0f3p133W0f2V380J3P/collapsed.png)
+If the student selects a D2L entity as the share target, she is given a choice of assignments. The student could leave this selection blank to submit the content outside of the context of any assignment.
 
-Alternatives:
+![](http://f.cl.ly/items/1S3y1C3l1b0a1j362R1d/share3.png)
 
-* Move Assessment clip to right side
+Once content has been associated with a D2L assignment, the content's sub-title (normally its type) indicates the status of the assessment.
 
-The assessment actions would be to submit (or resubmit), discuss, or check status, as in
+![](http://f.cl.ly/items/1x0D2U1U2b1B3B0C1h03/share4.png)
 
-![](http://f.cl.ly/items/022E0d1x343U3m3K320y/expanded.png)
+General interactions with D2L take place as normal OAE discussions. These discussions are private; only the student (via OAE) and instructor(s) (via D2L) participate and view.
 
-Discussions related to the assessment could be presented in a modal dialog (similar to way OAE presents content revisions today).
-
-![](http://f.cl.ly/items/3w1s1u0S1A232r430920/modal.png)
-
-#### Option 2: Integrate assessment within the existing interface
-
-Another approach is to integrate assessments within the existing OAE interface. The content subtitle can indicate assessment status, and the Share clip can be expanded to include submission.
-
-![](http://f.cl.ly/items/1j09230W3R0i0J060c11/noclip.png)
-
-When expanded, the Share clip offers the traditional sharing functionality as well as submission.
-
-![](http://f.cl.ly/items/1X340L2S3M400Q38100p/shareclip.png)
-
-Alternatives:
-
-* The Share clip might be renamed, e.g. "Share/Submit" or "Actions", as in the following
-
-![](http://f.cl.ly/items/0j202T3y2H1D470A1Q45/actions.png)
-
-In this approach, any discussion related to the assignment appears as a normal (private) OAE discussion.
+![](http://f.cl.ly/items/460B0D1l0x3D2W1G0A1x/share5.png)
