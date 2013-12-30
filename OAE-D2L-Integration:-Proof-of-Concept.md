@@ -47,6 +47,14 @@ Once content has been associated with a D2L assignment, the content's sub-title 
 
 ![](http://f.cl.ly/items/1x0D2U1U2b1B3B0C1h03/share4.png)
 
-General interactions with D2L take place as normal OAE discussions. These discussions are private; only the student (via OAE) and instructor(s) (via D2L) participate and view.
+Expanding the main content clip exposes an additional "Discuss" option. Initially the option could be limited to content that has been submitted for assessment.
+
+![](http://f.cl.ly/items/3O2V313r2F2g2J2i1p15/expanded2.png)
+
+Clicking on the "Discuss" button could display a distinct modal dialog box for discussion related to the assignment. That dialog could incorporate interface elements of particular relevance to an assessment. (For example, it could show the status and, if available, result of the assessment in a prominent location.)
+
+![](http://f.cl.ly/items/0t0E02163D3b3S3L1H3C/modal2.png)
+
+Alternatively, assessment-related discussions could be presented as normal OAE discussions. These discussions are private; only the student (via OAE) and instructor(s) (via D2L) participate and view.
 
 ![](http://f.cl.ly/items/460B0D1l0x3D2W1G0A1x/share5.png)
