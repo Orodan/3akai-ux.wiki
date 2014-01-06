@@ -58,3 +58,60 @@ Clicking on the "Discuss" button could display a distinct modal dialog box for d
 Alternatively, assessment-related discussions could be presented as normal OAE discussions. These discussions are private; only the student (via OAE) and instructor(s) (via D2L) participate and view.
 
 ![](http://f.cl.ly/items/460B0D1l0x3D2W1G0A1x/share5.png)
+
+### Implementation Notes
+
+This post outlines a potential strategy for integrating D2L reviews (aka _assessments_) in the OAE sharing feature as part of a proof of concept demonstration. **_The approach it suggests is not recommended for production implementation._**
+
+#### Loading the Content Page
+
+As part of the `content.js` code setup, if the content is owned by the current user, issue an additional API request to get a list of classes/assignments for the user. Store the results as an option (potential review targets) of the content profile. (Defer setting up the clips until the results are available.)
+
+#### Templates
+
+Create or modify a template based on `#autosuggest-suggested-template` for rendering review target suggestions using a distinct icon instead of a thumbnail (in `shared/oae/macros/autosuggest.html`).
+
+Create or modify a template based on `#autosuggest-selected-template` for review targets that are selected using a distinct icon instead of a thumbnail (in `shared/oae/macros/autosuggest.html`).
+
+Create an additional template for selection of a specific assignment (in `node_modules/oae-core/share/share.html`).
+
+Modify the `#share-notification-title-template` and the `#share-notification-body-template` as appropriate for review submission instead of normal sharing (in `node_modules/oae-core/share/share.html`).
+
+#### Set Up
+
+As part of the `node_modules/oae-core/share/js/share.js` code, check the content profile for potential review targets. If the list is not empty, modify the setup of the autosuggest plugin.
+
+* Instead of providing autosuggest a search URL, provide a local search function.
+* That function calls the standard `/api/search/share` endpoint and augments its results with any matching items from the potential review targets.
+* Results are only augmented if no review target is already selected (preventing the user from submitting the content for multiple reviews simultaneously).
+* Create an event handler for user selection of a specific assignment.
+* Create a `formatList` function to render suggested items based on either on the existing `#autosuggest-suggested-template` or the modified version, as appropriate. (Or use a modified version of the template in the existing logic.)
+* Create a `selectionAdded` function to adjust the rendering of selected items if they are review targets. (Existing code in `shared/oae/api/oae.api.util.js` hard-codes elements such as thumbnails that cannot be overridden by template changes, lines 832ff.)
+
+#### Auto Suggest Changes
+
+When the selected autosuggest items change (i.e. when `autoSuggestChanged` is called) perform several actions.
+
+* If the selected items don't include a review target, delete the template for assignments. Set the enable/disable state of the share button to its normal value.
+* If the selected items include a new review target, render the template for selecting a specific assignment using the list of assignments for that particular review target. Disable the share button until the user selects an assignment.
+
+#### Assignment Selection Changes
+
+When the new assignment change event handler is invoked:
+
+* If an assignment is selected, enable the share button.
+* If no assignment is selected, disable the share button.
+
+#### Saving the Share
+
+In the click handler for the `#share-save` button, add code to extract review targets in addition to principals from the `getSelection()` results.
+
+For review targets, use a separate API modeled on the existing `oae.api.content.shareContent` to submit content for review.
+
+In the `shareFunction` completion handler adjust the `data` parameters as appropriate for review templates.
+
+In the `shareFunction` completion handler provide error handling for errors in addition to `401`.
+
+#### Modifications to the API Utility Code
+
+In the wrapper around the third-party autosuggest plugin (in `shared/oae/api/oae.api.util.js`) add support for functions as well as URLs. If the setup options include a non-null `function` property, then pass that function to the autosuggest plugin instead of the `url` property (line 921).
