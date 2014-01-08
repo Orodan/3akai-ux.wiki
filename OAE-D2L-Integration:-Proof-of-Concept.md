@@ -39,7 +39,7 @@ The design approach below tries to leverage the existing OAE environment and com
 
 ![](http://f.cl.ly/items/260u3f1m0x2u190g002y/share2.png)
 
-Alternatively, the interface could pre-populate the available choices with "ghost items" representing the courses relevant to the user.
+Alternatively, the interface could pre-populate the available choices with "ghost items" representing the courses relevant to the user (instead of or in addition to the current "My library").
 
 ![](http://f.cl.ly/items/1g1L1D0x3p3g1X0K0f1K/ghost.png)
 
