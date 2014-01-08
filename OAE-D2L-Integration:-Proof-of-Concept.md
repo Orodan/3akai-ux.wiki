@@ -35,9 +35,13 @@ Some quick notes on a proof-of-concept integration between the [Open Academic En
 
 > Note: Alternative approaches can be see in earlier revisions of this document
 
-The design approach below tries to leverage the existing OAE environment and components by integrating D2L seamlessly within the OAE experience. To submit content for assessment, the student uses the existing Share functionality and shares the content with an entity representing the D2L course.
+The design approach below tries to leverage the existing OAE environment and components by integrating D2L seamlessly within the OAE experience. To submit content for assessment, the student uses the existing Share functionality and shares the content with an entity representing the D2L course. The D2L course could appear in as a suggested search item:
 
 ![](http://f.cl.ly/items/260u3f1m0x2u190g002y/share2.png)
+
+Alternatively, the interface could pre-populate the available choices with "ghost items" representing the courses relevant to the user.
+
+!()[http://f.cl.ly/items/1g1L1D0x3p3g1X0K0f1K/ghost.png]
 
 If the student selects a D2L entity as the share target, she is given a choice of assignments. The student could leave this selection blank to submit the content outside of the context of any assignment.
 
