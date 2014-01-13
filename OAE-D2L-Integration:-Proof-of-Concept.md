@@ -41,7 +41,7 @@ The design approach below tries to leverage the existing OAE environment and com
 
 Alternatively, the interface could pre-populate the available choices with "ghost items" representing the courses relevant to the user (instead of or in addition to the current "My library").
 
-![](http://f.cl.ly/items/1g1L1D0x3p3g1X0K0f1K/ghost.png)
+![](http://f.cl.ly/items/1g1L1D0x3p3g1X0K0f1K/ghost.png )
 
 If the student selects a D2L entity as the share target, she is given a choice of assignments. The student could leave this selection blank to submit the content outside of the context of any assignment.
 
