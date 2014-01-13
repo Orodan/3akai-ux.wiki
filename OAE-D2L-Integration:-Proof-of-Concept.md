@@ -41,7 +41,7 @@ The design approach below tries to leverage the existing OAE environment and com
 
 Alternatively, the interface could pre-populate the available choices with "ghost items" representing the courses relevant to the user (instead of or in addition to the current "My library").
 
-![](http://f.cl.ly/items/1g1L1D0x3p3g1X0K0f1K/ghost.png )
+![](http://f.cl.ly/items/1g1L1D0x3p3g1X0K0f1K/ghost.png)
 
 If the student selects a D2L entity as the share target, she is given a choice of assignments. The student could leave this selection blank to submit the content outside of the context of any assignment.
 
@@ -70,6 +70,8 @@ This post outlines a potential strategy for integrating D2L reviews (aka _assess
 #### Loading the Content Page
 
 As part of the `content.js` code setup, if the content is owned by the current user, issue an additional API request to get a list of classes/assignments for the user. Store the results as an option (potential review targets) of the content profile. (Defer setting up the clips until the results are available.)
+
+> Note that the current content profile does not indicate whether or not the content item is owned by the logged in user. An extension of the content profile or an additional API would be required.
 
 #### Templates
 
