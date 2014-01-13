@@ -124,3 +124,37 @@ In the `shareFunction` completion handler provide error handling for errors in a
 #### Modifications to the API Utility Code
 
 For finding review targets via search: In the wrapper around the third-party autosuggest plugin (in `shared/oae/api/oae.api.util.js`) add support for functions as well as URLs. If the setup options include a non-null `function` property, then pass that function to the autosuggest plugin instead of the `url` property (line 921).
+
+### Initial API Thoughts
+
+Some ideas on a proof-of-concept API (between the front-end and back-end):
+
+#### Get content's review status
+
+An API call to determine the review status (if any) of a given content item. Server should take into account content ownership (e.g. status should only be visible to content owner
+
+#### Get eligible review targets
+
+An API call to request an array (possibly empty) of eligible review targets for a given content item. Each element in the response array may be structured as:
+
+````
+{
+    targetId:  '1',                                   // unique identifier for the review target
+    shortName: 'CS6210',                              // brief name to use in buttons/labels
+    longName:  'CS6210: Advanced Operating Systems',  // full name of target
+    assignments: [                                    // array of potential assignments within target
+      {
+        assignmentId: '1',                            // unique identifier for the assignment
+        name:         'Mirroring VMs"                 // name of assignment
+      },
+      // ...
+    ]
+}
+```
+
+When constructing the list of potential review targets, the server should take into account 
+
+* ownership of the content item
+* "courses" associated with the user (e.g. registered courses)
+* assignments associated with each course
+* validity of assignments (e.g. too early, too late, already submitted, ...)
