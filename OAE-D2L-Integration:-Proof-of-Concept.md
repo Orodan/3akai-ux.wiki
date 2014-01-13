@@ -87,11 +87,14 @@ Modify the `#share-notification-title-template` and the `#share-notification-bod
 
 As part of the `node_modules/oae-core/share/js/share.js` code, check the content profile for potential review targets. If the list is not empty, modify the setup of the autosuggest plugin.
 
-* Instead of providing autosuggest a search URL, provide a local search function.
-* That function calls the standard `/api/search/share` endpoint and augments its results with any matching items from the potential review targets.
-* Results are only augmented if no review target is already selected (preventing the user from submitting the content for multiple reviews simultaneously).
-* Create an event handler for user selection of a specific assignment.
-* Create a `formatList` function to render suggested items based on either on the existing `#autosuggest-suggested-template` or the modified version, as appropriate. (Or use a modified version of the template in the existing logic.)
+* Selecting review targets via "ghost items"
+    * Add review targets as ghost items to autosuggest
+* Selecting review targets via search
+    * Instead of providing autosuggest a search URL, provide a local search function.
+    * That function calls the standard `/api/search/share` endpoint and augments its results with any matching items from the potential review targets.
+    * Results are only augmented if no review target is already selected (preventing the user from submitting the content for multiple reviews simultaneously).
+    * Create an event handler for user selection of a specific assignment.
+    * Create a `formatList` function to render suggested items based on either on the existing `#autosuggest-suggested-template` or the modified version, as appropriate. (Or use a modified version of the template in the existing logic.)
 * Create a `selectionAdded` function to adjust the rendering of selected items if they are review targets. (Existing code in `shared/oae/api/oae.api.util.js` hard-codes elements such as thumbnails that cannot be overridden by template changes, lines 832ff.)
 
 #### Auto Suggest Changes
@@ -120,4 +123,4 @@ In the `shareFunction` completion handler provide error handling for errors in a
 
 #### Modifications to the API Utility Code
 
-In the wrapper around the third-party autosuggest plugin (in `shared/oae/api/oae.api.util.js`) add support for functions as well as URLs. If the setup options include a non-null `function` property, then pass that function to the autosuggest plugin instead of the `url` property (line 921).
+For finding review targets via search: In the wrapper around the third-party autosuggest plugin (in `shared/oae/api/oae.api.util.js`) add support for functions as well as URLs. If the setup options include a non-null `function` property, then pass that function to the autosuggest plugin instead of the `url` property (line 921).
