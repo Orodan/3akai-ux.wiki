@@ -58,8 +58,6 @@ You can also run an individual test to save time when developing a widget.
 ```
 grunt test-file --path path/to/test.js
 ```
-casperjs test --includes='tests/casperjs/util/include/admin.js','tests/casperjs/util/include/collabdocs.js','tests/casperjs/util/include/config.js','tests/casperjs/util/include/content.js','tests/casperjs/util/include/discussions.js','tests/casperjs/util/include/follow.js','tests/casperjs/util/include/groups.js','tests/casperjs/util/include/users.js','tests/casperjs/util/include/util.js' --pre=tests/casperjs/util/prep.js path/to/test.js
-```
 
 ##### Write your own tests
 You can easily write your own tests in the existing framework. CasperJS looks for tests in `admin/tests/*` and `node_modules/oae-core/*/tests/`. If new files are added to those directories they automatically get picked up.
