@@ -152,5 +152,5 @@ If you want to check out a complete example you can [download the completed todo
 Extensive front- and back-end API documentation is available on any running server by pointing your browser to `/docs`.
 
 ## Getting help
-– irc #oae
-– on list oae-dev@collab.sakaiproject.org
+- irc #oae
+- on list oae-dev@collab.sakaiproject.org
