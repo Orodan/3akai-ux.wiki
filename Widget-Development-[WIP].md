@@ -42,15 +42,33 @@ Widgets can be used in 2 different ways:
     },
     "src": "upload.html"
 }
+```
+
 #### i18n
 `i18n` specifies the translation files that are available inside of the widget's `bundles` folder relative to the manifest file. They are standard `.properties` files.
+
 #### trigger
 `trigger` defines how the widget can be triggered from within the page. This has as an added advantage that any widget can be lazy-loaded instead of included on page load. There are two different kinds of triggers:
-- `selectors` are standard classes put on elements inside of the DOM. The widget framework automatically registers the click on these elements and loads the widget. Inside of your widget you will need to catch this click event (e.g. `$(document).on('click', '.oae-trigger-upload', function() {...});`
-- `events`
+- `selectors` are standard classes put on elements inside of the DOM. The widget framework automatically registers the click on these elements and loads the widget. Inside of your widget you will need to bind to this click event (e.g. `$(document).on('click', '.oae-trigger-upload', function(ev) {...});`).
+- `events` are standard events that can be fired to trigger the widget. The widget framework automatically picks up on these events and loads the widget. Inside of your widget you will need to bind to this event (e.g. `$(document).on('oae.trigger.upload', function(ev) {...});`).
+
 #### src
-```
+`src` is a reference to the widget HTML file relative to the manifest file.
+
 ### widget.html
+`widget.html` is the HTML file in the root of your widget directory. It is not a conventional HTML file as it does not have the usual html and body tags. They are not required as widgets will be loaded into an already existing HTML page. The widget HTML file contains the HTML that would normally be inserted into the body of the page and includes a link to the CSS and JavaScript included for the widget.
+
+```html
+<!-- CSS -->
+<link rel="stylesheet" type="text/css" href="css/todo.css" />
+
+<div id="todo-container"><!-- --></div>
+<div id="todo-template"><!-- --></div>
+
+<!-- JAVASCRIPT -->
+<script type="text/javascript" src="js/todo.js"></script>
+
+```
 
 ### widget.css
 
