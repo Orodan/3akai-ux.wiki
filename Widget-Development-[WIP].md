@@ -133,3 +133,4 @@ define(['jquery', 'oae.core'], function($, oae) {
 });
 ```
 ### bundles.properties
+`bundles.properties` are standard properties files that list the available keys and their translation. The widget framework will pick up the translations and use them where needed. There are already a bunch of translations available in the global bundles. It is recommended that you check these global bundles (`/ui/bundles`) first before adding in a new translation in the widget bundle.
