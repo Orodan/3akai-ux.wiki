@@ -150,6 +150,7 @@ If you want to check out a complete example you can [download the completed todo
 
 ## API documentation
 Extensive front- and back-end API documentation is available on any running server by pointing your browser to `/docs`.
+![screen shot 2014-03-12 at 15 31 57](https://f.cloud.github.com/assets/218391/2399136/f19ea1b6-a9fb-11e3-9cf6-5e25b67bec54.png)
 
 ## Getting help
 - irc.freenode.net #oae
