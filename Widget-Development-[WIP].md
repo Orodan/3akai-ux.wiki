@@ -90,6 +90,10 @@ Widgets can be used in 2 different ways:
 .todo-widget {
     margin: 7px;
 }
+
+.todo-widget li.todo-finished {
+    text-decoration: line-through;
+}
 ```
 ### widget.js
 
