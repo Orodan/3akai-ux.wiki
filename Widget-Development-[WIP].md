@@ -141,3 +141,7 @@ FILE_UPLOADED = File uploaded.
 FILES_NOT_UPLOADED = Files not uploaded.
 FILES_UPLOADED = File uploaded.
 ```
+
+# Getting started
+## Setting up your widget
+[A widget skeleton framework is available on our production server](https://collab.lib.cam.ac.uk/content/cam/xk6BOF4wd). You can download it straight to your OAE installation to get started. It contains all the components described above.
