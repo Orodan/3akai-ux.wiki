@@ -1,4 +1,7 @@
 ## The basics
+### What is a widget
+
+### How can a widget be used
 
 ## manifest.js
 
@@ -9,3 +12,4 @@
 ## widget.js
 
 ## bundles.properties
+
