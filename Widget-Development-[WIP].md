@@ -1,4 +1,4 @@
-## The basics
+# The basics
 ### What is a widget
 
 ### How can a widget be used
