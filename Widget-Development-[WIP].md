@@ -1,15 +1,16 @@
 # The basics
-### What is a widget
+## What is a widget
 
-### How can a widget be used
+## How can a widget be used
 
-## manifest.js
+## The widget framework
+### manifest.js
 
-## widget.html
+### widget.html
 
-## widget.css
+### widget.css
 
-## widget.js
+### widget.js
 
-## bundles.properties
+### bundles.properties
 
