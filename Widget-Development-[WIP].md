@@ -144,9 +144,9 @@ FILES_UPLOADED = File uploaded.
 
 # Getting started
 ## Setting up your widget
-[A widget skeleton framework is available on our production server](https://collab.lib.cam.ac.uk/content/cam/xk6BOF4wd). You can download it straight to your OAE installation to get started. It contains all the components described above.
+[A widget skeleton framework is available on our production server](https://cam.oaeproject.org/content/cam/xk6BOF4wd). You can download it straight to your OAE installation to get started. It contains all the components described above.
 
-If you want to check out a complete example you can [download the completed todo widget](https://collab.lib.cam.ac.uk/content/cam/e1ycauRPO).
+If you want to check out a complete example you can [download the completed todo widget](https://cam.oaeproject.org/content/cam/e1ycauRPO).
 
 ## API documentation
 Extensive front- and back-end API documentation is available on any running server by pointing your browser to `/docs`.
