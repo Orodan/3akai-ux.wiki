@@ -39,9 +39,9 @@ An example of the browser output:
 The OAE uses CasperJS to test widgets and scenarios. A single test lives completely separate from other tests in a sense that it's not reusing any data created by other tests. The reason for making this as modular as possible is to avoid data from tests influencing other tests. All tests have access to a shared API for user creation, content upload, log in/log out,...
 
 ##### Installation
-As outlined on the [installation page](http://docs.casperjs.org/en/latest/installation.html) there are several ways of installing CasperJS and its dependencies. If you're on a mac Homebrew is the fastest way to get up and running. We suggest following this guide for the most up to date documentation on installing CasperJS.
+As outlined on the [installation page](http://docs.casperjs.org/en/latest/installation.html) there are several ways of installing CasperJS and its dependencies. If you're on a mac Homebrew is the fastest way to get up and running. (As of this writing, you must install the development version of casperjs using `brew install casperjs --devel`.) We suggest following this guide for the most up to date documentation on installing CasperJS.
 
-Check your installation by running `casperjs --version` and `phantomjs --version`. The OAE currently supports CasperJS v1.0.x and PhantomJS v1.9.x.
+Check your installation by running `casperjs --version` and `phantomjs --version`. The OAE currently supports CasperJS v1.1.x and PhantomJS v1.9.x.
 
 CasperJS will execute all tests on a new tenant `test.oae.com`. For the tenant to be available you will have to add `test.oae.com` to your hosts file.
 
