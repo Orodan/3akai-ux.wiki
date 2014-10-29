@@ -48,10 +48,10 @@ CasperJS will execute all tests on a new tenant `test.oae.com`. For the tenant t
 As with the QUnit tests you will need to run `npm install -d` in the `3akai-ux` repository to install any other dependencies that drive CasperJS. Grunt uses the `grunt-casperjs` module to run tests and tries to install CasperJS if it has not been detected on your machine. The module is suffering from a bug where it fails to install CasperJS so it is advised to install CasperJS before running `npm install -d`.
 
 ##### Running the CasperJS tests
-Once CasperJS has been installed, `npm install -d` completes successfully and you added the test tenant to your hosts file you are ready to run the tests by executing `grunt casperjs` in the 3akai-ux directory.
+Once CasperJS has been installed, `npm install -d` completes successfully and you added the test tenant to your hosts file you are ready to run the tests by executing `grunt ghost` in the 3akai-ux directory.
 
 An example of the terminal output:
-![`grunt casperjs` terminal output](http://s16.postimg.org/hb9mepnhh/Screen_Shot_2013_10_23_at_11_23_15.png)
+![`grunt ghost` terminal output](http://s16.postimg.org/hb9mepnhh/Screen_Shot_2013_10_23_at_11_23_15.png)
 
 ###### Running an individual test
 You can also run an individual test to save time when developing a widget.
