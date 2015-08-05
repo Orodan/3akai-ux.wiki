@@ -56,7 +56,7 @@ An example of the terminal output:
 ###### Running an individual test
 You can also run an individual test to save time when developing a widget.
 ```
-grunt test-file --path path/to/test.js
+grunt test-file --path=path/to/test.js
 ```
 
 ##### Write your own tests
